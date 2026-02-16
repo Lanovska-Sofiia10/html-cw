@@ -50,7 +50,6 @@ header{
     gap: 50px;
 }
 .header__w-1250 nav ul a{
-    text-decoration: none;
     color: #2B2C34;
     font-size: 20px;
     font-style: normal;
@@ -437,6 +436,7 @@ footer{
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    padding-bottom: 50px;
 }
 .footer__w-1250>div>div:nth-child(1){
     display: flex;
@@ -444,11 +444,13 @@ footer{
 }
 .footer__w-1250>div>div:nth-child(1) ul{
     display: flex;
+    justify-content: flex-start;
+    align-items: center;
     gap: 30px;
     list-style: none;
     padding: 0;
 }
-.footer__w-1250>div>div:nth-child(1)>h3{
+.footer__w-1250>div>div:nth-child(1) h3{
     color: #001858;
     font-size: 36px;
     font-style: normal;
@@ -469,6 +471,7 @@ footer{
     font-style: normal;
     font-weight: 400;
     line-height: normal;
+    padding: 20px 0;
 }
 .footer__w-1250>div>div:nth-child(2){
     display: flex;
@@ -489,7 +492,7 @@ footer{
     list-style: none;
     padding: 0;
 }
-.footer__w-1250>div>div:nth-child(2)>div>ul h3{
+.footer__w-1250>div>div:nth-child(2)>div h4{
     color: #2B2C34;
     font-size: 20px;
     font-style: normal;
@@ -497,12 +500,15 @@ footer{
     line-height: normal;
     text-transform: uppercase;
 }
-.footer__w-1250>div>div:nth-child(2)>div>ul a{
+.footer__w-1250>div>div:nth-child(2)>div ul a{
     color: #2B2C34;
     font-size: 18px;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
+}
+.footer__w-1250 hr{
+    background: #C0C0C0;
 }
 .footer__w-1250 p{
     color: #2B2C34;
@@ -510,4 +516,5 @@ footer{
     font-style: normal;
     font-weight: 400;
     line-height: normal;
+    padding-top: 26px;
 }
